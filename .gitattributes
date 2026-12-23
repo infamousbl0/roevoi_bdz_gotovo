@@ -1,0 +1,2 @@
+*.dat -text whitespace=-blank-at-eof
+*.sln -text whitespace=-blank-at-eof
